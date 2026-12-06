@@ -6,7 +6,7 @@ title: Family LIHTC Developments in the past decade and School Performance in Ne
 
 ## Introduction
 
-> **To be added: ** why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
+> **Need to work on ** why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
 
 ## Data and approach
 
@@ -61,13 +61,11 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Only below-average schools | 26 |
 | Nearby schools have no test data (K–2) | 5 |
 
-> **Any Patterns that show up:** 
-
 ## Data sources
 
 - Family LIHTC awards and QAP scoring, 2015–2025: New Jersey Housing and Mortgage Finance Agency (NJHMFA), compiled and geocoded by the author.
 - School performance, 2024-25: New Jersey Department of Education, School Performance Reports.
-- Public school locations, 2024-25: compiled and geocoded by the author.
+- Public school locations, 2024-25: New Jersey Department of Education, School Performance Reports.
 - School district boundaries: U.S. Census Bureau school district boundaries (elementary, secondary and unified).
 - County boundaries: NJGIN, 2021.
 - Basemap: Esri World Topographic Map.
