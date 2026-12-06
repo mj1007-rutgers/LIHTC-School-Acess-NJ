@@ -1,12 +1,12 @@
 ---
-title: Family LIHTC and School Performance in New Jersey
+title: Family LIHTC Developments in the past decade and School Performance in New Jersey
 ---
 
-*Your Name · Rutgers Bloustein School · December 2026*
+*Megha Jhawar · Command Line GIS · Fall 2026*
 
 ## Introduction
 
-> ✏️ **Your text here:** why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools, and the question this project asks.
+> ✏️ **To be added: ** why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
 
 ## Data and approach
 
@@ -17,31 +17,27 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 - School performance is the 2024-25 share of students proficient in ELA and math, compared with the state average (NJSLA for grades 3–10; NJGPA for high schools). K–2 schools take no state tests.
 - "QAP school points" are the points each application received for proximity to proficient schools. Point breakdowns are not available for 2015, 2017, 2018 and 2021.
 
-> ✏️ **Your text here:** any limitations or choices you want to explain.
+>  **Data Sources and Gaps:** 
 
 ## Family LIHTC developments and public schools
 
-> ✏️ **Your text here:** introduce Map 1.
+> ✏️ **Map 1:** introduce Map 1.
 
 ![Map 1: family LIHTC developments and public schools in New Jersey](images/map1_lihtc_schools_districts.png)
 
 *Map 1. All 94 family LIHTC developments awarded 2015–2025 (squares) and New Jersey's public schools (dots), with school district and county boundaries.*
 
-> ✏️ **Your text here:** what readers should take from Map 1.
-
-## Award period, school points and school density
-
-> ✏️ **Your text here:** introduce Map 2.
+> ✏️ **Map 2** introduce Map 2.
 
 ![Map 2: family LIHTC by award period and QAP school points, with number of schools per school district](images/map2_lihtc_period_school_points.png)
 
 *Map 2. Shape shows the award period (circle = before 2018, triangle = 2018 or later); green marks the 27 developments that claimed QAP school points. Districts are shaded by number of public schools.*
 
-> ✏️ **Your text here:** what Map 2 shows.
+> ✏️ **What Map 2 shows** what Map 2 shows.
 
 ## How close are new developments to a school in their own district?
 
-> ✏️ **Your text here:** introduce Map 3.
+> ✏️ **Map 3** introduce Map 3.
 
 ![Map 3: family LIHTC awarded 2018 or later and distance to a school in the same district](images/map3_lihtc_school_proximity.png)
 
@@ -53,11 +49,11 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Some within ½ mile | 2 |
 | None within ½ mile (all within ½–3 miles) | 29 |
 
-> ✏️ **Your text here:** what Map 3 shows.
+> ✏️ **What Map 3 shows :** what Map 3 shows.
 
 ## Explore: the schools near each development
 
-> ✏️ **Your text here:** introduce the interactive map.
+> ✏️ **Interactive Map:** 
 
 <iframe src="interactive_map.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
 
@@ -70,11 +66,11 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Only below-average schools | 26 |
 | Nearby schools have no test data (K–2) | 5 |
 
-> ✏️ **Your text here:** what the interactive map reveals.
+> ✏️ **Interactive Map and it's purpose** what the interactive map reveals.
 
 ## Findings and policy implications
 
-> ✏️ **Your text here:** your main findings and what they mean for New Jersey's QAP.
+> ✏️ **Any Patterns that show up:** 
 
 ## Data sources
 
