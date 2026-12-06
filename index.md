@@ -6,7 +6,7 @@ title: Family LIHTC Developments in the past decade and School Performance in Ne
 
 ## Introduction
 
-> ✏️ **To be added: ** why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
+> **To be added: ** why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
 
 ## Data and approach
 
@@ -21,24 +21,21 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 
 ## Family LIHTC developments and public schools
 
-> ✏️ **Map 1:** introduce Map 1.
+> **Map 1:** purpose
 
 ![Map 1: family LIHTC developments and public schools in New Jersey](images/map1_lihtc_schools_districts.png)
 
 *Map 1. All 94 family LIHTC developments awarded 2015–2025 (squares) and New Jersey's public schools (dots), with school district and county boundaries.*
 
-> ✏️ **Map 2** introduce Map 2.
+> **Map 2** purpose
 
 ![Map 2: family LIHTC by award period and QAP school points, with number of schools per school district](images/map2_lihtc_period_school_points.png)
 
 *Map 2. Shape shows the award period (circle = before 2018, triangle = 2018 or later); green marks the 27 developments that claimed QAP school points. Districts are shaded by number of public schools.*
 
-> ✏️ **What Map 2 shows** what Map 2 shows.
-
 ## How close are new developments to a school in their own district?
 
-> ✏️ **Map 3** introduce Map 3.
-
+> **Map 3** purpose
 ![Map 3: family LIHTC awarded 2018 or later and distance to a school in the same district](images/map3_lihtc_school_proximity.png)
 
 *Map 3. Family LIHTC awarded 2018 or later (triangles; green = claimed school points). Districts are colored by whether all, some or none of their developments are within ½ mile of a public school in the same district.*
@@ -49,11 +46,9 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Some within ½ mile | 2 |
 | None within ½ mile (all within ½–3 miles) | 29 |
 
-> ✏️ **What Map 3 shows :** what Map 3 shows.
-
 ## Explore: the schools near each development
 
-> ✏️ **Interactive Map:** 
+> **Interactive Map:** 
 
 <iframe src="interactive_map.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
 
@@ -66,11 +61,7 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Only below-average schools | 26 |
 | Nearby schools have no test data (K–2) | 5 |
 
-> ✏️ **Interactive Map and it's purpose** what the interactive map reveals.
-
-## Findings and policy implications
-
-> ✏️ **Any Patterns that show up:** 
+> **Any Patterns that show up:** 
 
 ## Data sources
 
