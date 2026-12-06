@@ -51,7 +51,7 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 
 > **Interactive Map:** 
 *Hover over a triangle for a summary; click it for the nearby schools, their district and test scores. Use the box at the top right to turn layers on and off. [Open the map full screen](awarded_developments_and_school_performance.html).*
-> 
+
 <iframe src="awarded_developments_and_school_performance.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
 
 | Best same-district school within ½ mile | Developments |
