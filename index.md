@@ -27,6 +27,7 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 
 *Map 1. All 94 family LIHTC developments awarded 2015–2025 (squares) and New Jersey's public schools (dots), with school district and county boundaries.*
 
+## Family LIHTC developments awarded school points and Number of schools in the School District
 > **Map 2** purpose
 
 ![Map 2: family LIHTC by award period and QAP school points, with number of schools per school district](images/map2_lihtc_period_school_points.png)
