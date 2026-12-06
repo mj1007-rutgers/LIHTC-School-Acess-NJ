@@ -23,21 +23,21 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 
 > **Map 1:** purpose
 
-![Map 1: family LIHTC developments and public schools in New Jersey](images/map1_lihtc_schools_districts.png)
+![Map 1: family LIHTC developments and public schools in New Jersey](images/lihtc_and_Public_Schools.png)
 
 *Map 1. All 94 family LIHTC developments awarded 2015–2025 (squares) and New Jersey's public schools (dots), with school district and county boundaries.*
 
 ## Family LIHTC developments awarded school points and Number of schools in the School District
 > **Map 2** purpose
 
-![Map 2: family LIHTC by award period and QAP school points, with number of schools per school district](images/map2_lihtc_period_school_points.png)
+![Map 2: family LIHTC by award period and QAP school points, with number of schools per school district](images/LIHTC_by_School_points_and_Schools_in_the_district.png)
 
 *Map 2. Shape shows the award period (circle = before 2018, triangle = 2018 or later); green marks the 27 developments that claimed QAP school points. Districts are shaded by number of public schools.*
 
 ## How close are new developments to a school in their own district?
 
 > **Map 3** purpose
-![Map 3: family LIHTC awarded 2018 or later and distance to a school in the same district](images/map3_lihtc_school_proximity.png)
+![Map 3: family LIHTC awarded 2018 or later and distance to a school in the same district](images/LIHTC_by_School_distance.png)
 
 *Map 3. Family LIHTC awarded 2018 or later (triangles; green = claimed school points). Districts are colored by whether all, some or none of their developments are within ½ mile of a public school in the same district.*
 
@@ -50,7 +50,7 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 ## Explore: the schools near each development
 
 > **Interactive Map:** 
-*Hover over a triangle for a summary; click it for the nearby schools, their district and test scores. Use the box at the top right to turn layers on and off. [Open the map full screen](interactive_map.html).*
+*Hover over a triangle for a summary; click it for the nearby schools, their district and test scores. Use the box at the top right to turn layers on and off. [Open the map full screen](awarded_developments_and_school_performance.html).*
 > 
 <iframe src="interactive_map.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
 
