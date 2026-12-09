@@ -41,10 +41,10 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Some within ½ mile | 2 |
 | None within ½ mile (all within ½–3 miles) | 29 |
 
-## Explore: the schools near each development
+## The schools near each development
 
-> **Interactive Map:** 
-*Hover over a triangle for a summary; click it for the nearby schools, their district and test scores. Use the box at the top right to turn layers on and off. [Open the map full screen](awarded_developments_and_school_performance.html).*
+> **Interactive Map:**
+[Open the map full screen](awarded_developments_and_school_performance.html).*
 
 <iframe src="awarded_developments_and_school_performance.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
 
@@ -55,7 +55,7 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Only below-average schools | 26 |
 | Nearby schools have no test data (K–2) | 5 |
 
-## Data sources
+# Data sources
 
 - Family LIHTC awards and QAP scoring, 2015–2025: New Jersey Housing and Mortgage Finance Agency (NJHMFA), compiled and geocoded by the author.
 - School performance, 2024-25: New Jersey Department of Education, School Performance Reports.
