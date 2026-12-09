@@ -4,11 +4,11 @@ title: Family LIHTC Developments in the past decade and School Performance in Ne
 
 *Megha Jhawar · Command Line GIS · Fall 2026*
 
-## Introduction
+# Introduction
 
-> **Need to work on ** why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
+**Need to work on ** why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
 
-## Data and approach
+# Data and approach
 
 This project looks at **94 family LIHTC developments** awarded in New Jersey between 2015 and 2025, the state's **2,508 public schools** (adult education excluded), and school district boundaries.
 
@@ -17,22 +17,22 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 - School performance is the 2024-25 share of students proficient in ELA and math, compared with the state average (NJSLA for grades 3–10; NJGPA for high schools). K–2 schools take no state tests.
 - "QAP school points" are the points each application received for proximity to proficient schools. Point breakdowns are not available for 2015, 2017, 2018 and 2021.
 
->  **Data Sources and Gaps:** 
+**Data Sources and Gaps:** 
 
-## Family LIHTC developments and public schools
+# Family LIHTC developments and public schools
 
-> **Map 1:** purpose
+**Map 1:** purpose
 
 ![Map 1: family LIHTC developments and public schools in New Jersey](LIHTC%20and%20Public%20Schools%20NJ.png)
 
-## Family LIHTC developments awarded school points and Number of schools in the School District
-> **Map 2** purpose
+# Family LIHTC developments awarded school points and Number of schools in the School District
+**Map 2** purpose
 
 ![Map 2: family LIHTC by award period and QAP school points, with number of schools per school district](LIHTC%20by%20School%20points%20and%20Schools%20in%20the%20district.png)
 
-## How close are new developments to a school in their own district?
+# How close are new developments to a school in their own district?
 
-> **Map 3** purpose
+**Map 3** purpose
 ![Map 3: family LIHTC awarded 2018 or later and distance to a school in the same district](LIHTC%20by%20School%20distance.png)
 
 | District group (2018 or later) | Districts |
@@ -41,9 +41,9 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Some within ½ mile | 2 |
 | None within ½ mile (all within ½–3 miles) | 29 |
 
-## The schools near each development
+# The schools near each development
 
-> **Interactive Map:**
+**Interactive Map:**
 [Open the map full screen](awarded_developments_and_school_performance.html).*
 
 <iframe src="awarded_developments_and_school_performance.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
