@@ -1,13 +1,13 @@
 # Family LIHTC Developments in the past decade and School Performance in New Jersey
 *Megha Jhawar · Command Line GIS · Fall 2026*
 
-## Introduction
+# Introduction
 
-**Need to work on ** why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
+why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
 
-## Data and approach
+# Data and approach
 
-This project looks at **94 family LIHTC developments** awarded in New Jersey between 2015 and 2025, the state's **2,508 public schools** (adult education excluded), and school district boundaries.
+This project looks at **94 9% family LIHTC developments** awarded in New Jersey between 2015 and 2025, the state's **2,508 public schools** (adult education excluded), and school district boundaries.
 
 - Each development is matched to the school district it sits in.
 - Distance is measured in a straight line from each development to the nearest public school **in the same school district**. Half a mile and three miles are the distances used in the QAP's school criteria.
@@ -16,15 +16,15 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 
 **Data Sources and Gaps:** 
 
-## Family LIHTC developments and public schools
+# Family LIHTC developments and public schools
 
 ![Map 1: family LIHTC developments and public schools in New Jersey](LIHTC%20and%20Public%20Schools%20NJ.png)
 
-## Family LIHTC developments awarded school points and Number of schools in the School District
+# Family LIHTC developments awarded school points and Number of schools in the School District
 
 ![Map 2: family LIHTC by award period and QAP school points, with number of schools per school district](LIHTC%20by%20School%20points%20and%20Schools%20in%20the%20district.png)
 
-## How close are new developments to a school in their own district?
+# How close are new developments to a school in their own district?
 
 ![Map 3: family LIHTC awarded 2018 or later and distance to a school in the same district](LIHTC%20by%20School%20distance.png)
 
@@ -34,7 +34,7 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Some within ½ mile | 2 |
 | None within ½ mile (all within ½–3 miles) | 29 |
 
-## The schools near each development
+# The schools near each development
 
 **Interactive Map:**
 [Open the map full screen](awarded_developments_and_school_performance.html).*
@@ -48,7 +48,7 @@ This project looks at **94 family LIHTC developments** awarded in New Jersey bet
 | Only below-average schools | 26 |
 | Nearby schools have no test data (K–2) | 5 |
 
-## Data sources
+# Data sources
 
 - Family LIHTC awards and QAP scoring, 2015–2025: New Jersey Housing and Mortgage Finance Agency (NJHMFA), compiled and geocoded by the author.
 - School performance, 2024-25: New Jersey Department of Education, School Performance Reports.
