@@ -40,7 +40,7 @@ The LIHTC development dataset was manually compiled by the author from data on a
 # School-going population (18 year and below) below poverty level with LIHTC and Public schools 
 
 
-|---|  **Class**  | **Districts** |
+| |  **Class**  | **Districts** |
 |---|---|---|
 | 0  | 0.0–4.2% | 207 |
 | 1 | 4.2–10.5% | 150 |
