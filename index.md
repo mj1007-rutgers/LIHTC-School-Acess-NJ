@@ -12,8 +12,8 @@ The New Jersey Qualified Allocation Plan dictates which developments can be awar
 This project looks at **94 9% family LIHTC developments** awarded in New Jersey between 2015 and 2025, the state's **2,508 public schools** (adult education excluded), and school district boundaries.
 
 - LIHTC Family Development Awarded - The LIHTC development dataset was manually compiled by the author from NJHFMA data on awarded developments from 2015 to 2025. In 2018 and 2021, there was no breakdown of the points scored; these are shown as 'not recorded' in the maps below.
-- Public School in NJ - The Public School dataset, from NJ Department of Education, needed to be cleaned and extracted for school performance is the 2024-25 share of students proficient in ELA and math, compared with the state average (NJSLA for grades 3–10; NJGPA for high schools). K–2 schools take no state tests, along with children from economically disadvantaged backgrounds.
-- ACS 2020-2024 Population and Children (18 years and below) - Children (18 years or below) below peverty level at the scale of school districts is a small population group, due to which the CV for most of the school districts is higher than 40. Because of this, Population below poverty level was added as a variable in the interactive map.
+- Public School in NJ - The Public School dataset, from the NJ Department of Education, needed to be cleaned and extracted for school performance; it includes the 2024-25 share of students proficient in ELA and math, compared with the state average (NJSLA for grades 3–10; NJGPA for high schools). K–2 schools take no state tests, along with children from economically disadvantaged backgrounds.
+- ACS 2020-2024 Population and Children (18 years and below) - Children (18 years or below) below poverty level at the scale of school districts is a small population group, due to which the CV for most of the school districts is higher than 40. Because of this, Population below the poverty level was added as a variable in the interactive map.
 - LIHTC and School points are spatially joined to Unified School District polygons to ensure that the developments are read in relation to the districts they fall into.
 - Distance is measured in a straight line from each development to the nearest public school **in the same school district**. Half a mile and three miles are the distances used in the QAP's school criteria. 
 
@@ -35,7 +35,7 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 | Some within ½ mile | 2 |
 | None within ½ mile (all within ½–3 miles) | 29 |
 
-# School-going population (18 year and below) below poverty level with LIHTC and Public schools 
+# School-going population (18 years and below) below poverty level with LIHTC and Public schools 
 
 ![Map 4: Children (18 years or below) below poverty level with LIHTC and Public Schools](Child%20Poverty%20Level.png)
 
@@ -50,9 +50,10 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 # The schools near each development
 
 **Interactive Map:**
-[Open the map full screen](interactive_child_poverty_lihtc_schools.html).
 
-<iframe src="interactive_child_poverty_lihtc_schools.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
+[Open the map full screen](interactive_child_poverty_lihtc_schools.html?v=2)
+
+<iframe src="interactive_child_poverty_lihtc_schools.html?v=2" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
 
 | Best same-district school within ½ mile | Developments |
 |---|---|
@@ -63,9 +64,9 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 
 # Data sources
 
-- Family LIHTC awards and QAP scoring, 2015–2025: New Jersey Housing and Mortgage Finance Agency (NJHMFA), compiled and geocoded by the author.
-- School performance, 2024-25: New Jersey Department of Education, School Performance Reports.
-- Public school locations, 2024-25: New Jersey Department of Education, School Performance Reports.
-- School district boundaries: U.S. Census Bureau school district boundaries (elementary, secondary and unified).
-- County boundaries: NJGIN, 2021.
-- Basemap: Esri World Topographic Map.
+- Family LIHTC awards and QAP scoring, 2015–2025: New Jersey Housing and Mortgage Finance Agency (NJHMFA), compiled and geocoded by the author
+- School performance, 2024-25: New Jersey Department of Education, School Performance Reports
+- Public school locations, 2024-25: New Jersey Department of Education, School Performance Reports
+- School district boundaries: U.S. Census Bureau unified school district boundaries 
+- County boundaries: NJGIN, 2021
+- Basemap: Esri World Topographic Map, Esri World Light Gray Canvas Map
