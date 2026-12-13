@@ -37,7 +37,7 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 
 # School-going population (18 year and below) below poverty level with LIHTC and Public schools 
 
-![Map 4: Children (18 years or below) below poverty level with LIHTC and Public Schools](Child%Poverty%Level.png)
+![Map 4: Children (18 years or below) below poverty level with LIHTC and Public Schools](Child%20Poverty%20Level.png)
 
 | |  **Class**  | **Districts** |
 |---|---|---|
@@ -50,7 +50,7 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 # The schools near each development
 
 **Interactive Map:**
-[Open the map full screen](interactive_child_poverty_lihtc_schools.html).*
+[Open the map full screen](interactive_child_poverty_lihtc_schools.html).
 
 <iframe src="interactive_child_poverty_lihtc_schools.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
 
