@@ -55,9 +55,9 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 # The schools near each development
 
 **Interactive Map:**
-[Open the map full screen](awarded_developments_and_school_performance.html).*
+[Open the map full screen](interactive_child_poverty_lihtc_schools.html).*
 
-<iframe src="awarded_developments_and_school_performance.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
+<iframe src="interactive_child_poverty_lihtc_schools.html" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
 
 | Best same-district school within ½ mile | Developments |
 |---|---|
