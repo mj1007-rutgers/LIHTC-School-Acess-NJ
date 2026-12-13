@@ -49,9 +49,7 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 
 # The schools near each development
 
-**Interactive Map:**
-
-[Open the map full screen](interactive_child_poverty_lihtc_schools.html?v=2)
+**Interactive Map:** [Open the map full screen](interactive_child_poverty_lihtc_schools.html?v=2)
 
 <iframe src="interactive_child_poverty_lihtc_schools.html?v=2" width="100%" height="650" style="border:1px solid #ddd;" title="Interactive map of family LIHTC developments and nearby schools"></iframe>
 
