@@ -3,7 +3,9 @@
 
 # Introduction
 
-why school access matters for families in LIHTC housing, how New Jersey's QAP rewards proximity to proficient schools
+The project maps school proximity and performance with regard to 9% Low Income Housing Tax Credit developments awarded in NJ since 2015. 
+
+The New Jersey Qualified Allocation Plan dictates which developments can be awarded tax credits in a given year. It is done through a scoring system, which is updated and revised based on the state's agenda and goals. In 2018, NJHFMA introduced schools as a category in which developments could score 1-3 points, rewarding developments for their proximity to proficient schools. Through this project, I am attempting to locate how many developments are built around such schools that can provide access to good education for children from low-income families. 
 
 # Data and approach
 
@@ -15,6 +17,7 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 - "QAP school points" are the points each application received for proximity to proficient schools. Point breakdowns are not available for 2015, 2017, 2018 and 2021.
 
 **Data Sources and Gaps:** 
+The LIHTC development dataset was manually compiled by the author from data on awarded developments from 2015 to 2025 from NJHFMA. In 2018 and 2021, there was no breakdown of the points scored which are accounted as not recorded in the datasets.
 
 # Family LIHTC developments and public schools
 
@@ -33,6 +36,17 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 | All developments within ½ mile of a same-district school | 19 |
 | Some within ½ mile | 2 |
 | None within ½ mile (all within ½–3 miles) | 29 |
+
+# School-going population (18 year and below) below poverty level with LIHTC and Public schools 
+
+
+|---|  **Class**  | **Districts** |
+|---|---|---|
+| 0  | 0.0–4.2% | 207 |
+| 1 | 4.2–10.5% | 150 |
+| 2 | 10.5–19.8% | 79 |
+| 3 | 19.8–33.5% | 55 |
+| 4 | 33.5–68.9% | 18 |
 
 # The schools near each development
 
