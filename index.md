@@ -3,24 +3,19 @@
 
 # Introduction
 
-The project maps school proximity and performance with regard to 9% Low Income Housing Tax Credit developments awarded in NJ since 2015. 
+The project maps school proximity and performance with regard to 9% Low Income Housing Tax Credit (LIHTC) developments awarded in NJ since 2015. 
 
-The New Jersey Qualified Allocation Plan dictates which developments can be awarded tax credits in a given year. It is done through a scoring system, which is updated and revised based on the state's agenda and goals. In 2018, NJHFMA introduced schools as a category in which developments could score 1-3 points, rewarding developments for their proximity to proficient schools. Through this project, I am attempting to locate how many developments are built around such schools that can provide access to good education for children from low-income families. 
+The New Jersey Qualified Allocation Plan dictates which developments can be awarded tax credits in a given year. It is done through a scoring system, which is updated and revised based on the state's agenda and goals. In 2018, New Jersey Housing and Mortgage Finance Agency (NJHFMA introduced schools as a category in which developments could score 1-3 points, rewarding developments for their proximity to proficient schools. Through this project, I am attempting to locate how many developments are built around such schools that can provide access to good education for children from low-income families. 
 
 # Data and approach
 
 This project looks at **94 9% family LIHTC developments** awarded in New Jersey between 2015 and 2025, the state's **2,508 public schools** (adult education excluded), and school district boundaries.
 
-- Each development is matched to the school district it sits in.
-- Distance is measured in a straight line from each development to the nearest public school **in the same school district**. Half a mile and three miles are the distances used in the QAP's school criteria.
-- School performance is the 2024-25 share of students proficient in ELA and math, compared with the state average (NJSLA for grades 3–10; NJGPA for high schools). K–2 schools take no state tests.
-- "QAP school points" are the points each application received for proximity to proficient schools. Point breakdowns are not available for 2015, 2017, 2018 and 2021.
-
-**Data Sources and Gaps:** 
 - LIHTC Family Development Awarded - The LIHTC development dataset was manually compiled by the author from NJHFMA data on awarded developments from 2015 to 2025. In 2018 and 2021, there was no breakdown of the points scored; these are shown as 'not recorded' in the maps below.
-- Public School in NJ - The Public School dataset, from NJ Department of Education, needed to be cleaned and extracted to use the median growth rate of students in English Language Arts(ELA) and Math scores, along with children from economically disadvantaged backgrounds. 
+- Public School in NJ - The Public School dataset, from NJ Department of Education, needed to be cleaned and extracted for school performance is the 2024-25 share of students proficient in ELA and math, compared with the state average (NJSLA for grades 3–10; NJGPA for high schools). K–2 schools take no state tests, along with children from economically disadvantaged backgrounds.
 - ACS 2020-2024 Population and Children (18 years and below) - Children (18 years or below) below peverty level at the scale of school districts is a small population group, due to which the CV for most of the school districts is higher than 40. Because of this, Population below poverty level was added as a variable in the interactive map.
-- LIHTC and School points is spatially joined to Unified School Districts polygons to ensure that the developments are read in relation to districts they fall into. 
+- LIHTC and School points are spatially joined to Unified School District polygons to ensure that the developments are read in relation to the districts they fall into.
+- Distance is measured in a straight line from each development to the nearest public school **in the same school district**. Half a mile and three miles are the distances used in the QAP's school criteria. 
 
 # Family LIHTC developments and public schools
 
@@ -42,7 +37,7 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 
 # School-going population (18 year and below) below poverty level with LIHTC and Public schools 
 
-![Map 4: Children (18 years or below) below poverty level with LIHTC and Public Schools](Child%Poverty%Levelpng)
+![Map 4: Children (18 years or below) below poverty level with LIHTC and Public Schools](Child%Poverty%Level.png)
 
 | |  **Class**  | **Districts** |
 |---|---|---|
