@@ -17,7 +17,10 @@ This project looks at **94 9% family LIHTC developments** awarded in New Jersey 
 - "QAP school points" are the points each application received for proximity to proficient schools. Point breakdowns are not available for 2015, 2017, 2018 and 2021.
 
 **Data Sources and Gaps:** 
-The LIHTC development dataset was manually compiled by the author from data on awarded developments from 2015 to 2025 from NJHFMA. In 2018 and 2021, there was no breakdown of the points scored which are accounted as not recorded in the datasets.
+- LIHTC Family Development Awarded - The LIHTC development dataset was manually compiled by the author from NJHFMA data on awarded developments from 2015 to 2025. In 2018 and 2021, there was no breakdown of the points scored; these are shown as 'not recorded' in the maps below.
+- Public School in NJ - The Public School dataset, from NJ Department of Education, needed to be cleaned and extracted to use the median growth rate of students in English Language Arts(ELA) and Math scores, along with children from economically disadvantaged backgrounds. 
+- ACS 2020-2024 Population and Children (18 years and below) - Children (18 years or below) below peverty level at the scale of school districts is a small population group, due to which the CV for most of the school districts is higher than 40. Because of this, Population below poverty level was added as a variable in the interactive map.
+- LIHTC and School points is spatially joined to Unified School Districts polygons to ensure that the developments are read in relation to districts they fall into. 
 
 # Family LIHTC developments and public schools
 
@@ -39,6 +42,7 @@ The LIHTC development dataset was manually compiled by the author from data on a
 
 # School-going population (18 year and below) below poverty level with LIHTC and Public schools 
 
+![Map 4: Children (18 years or below) below poverty level with LIHTC and Public Schools](Child%Poverty%Levelpng)
 
 | |  **Class**  | **Districts** |
 |---|---|---|
